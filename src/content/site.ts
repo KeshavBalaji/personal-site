@@ -64,15 +64,6 @@ export const site = {
   publications: [
     {
       title:
-        "Population-Aware Contrastive Channel Embeddings for Intracranial EEG",
-      authors:
-        "Keshav Balaji*, Shivashriganesh P. Mahato*, Divyansha Lachi, Eva L. Dyer",
-      venue: "Machine Learning for Health (ML4H)",
-      year: 2026,
-      github: "https://github.com/nerdslab/iCLR",
-    },
-    {
-      title:
         "BrainWideBench: Benchmarking large-scale pretraining and across-animal transfer in multi-region neural recordings",
       authors:
         "Alexandre Andre*, Shivashriganesh P. Mahato*, Vinam Arora, Keshav Balaji, et al.",
@@ -88,6 +79,15 @@ export const site = {
         "Vinam Arora, Divyansha Lachi, Shivashriganesh P. Mahato, Alexandre Andre, Jacob Poschl, Keshav Balaji, Gaelle Chapuis, Matthew R. Whiteway, Eva L. Dyer",
       venue: "International Conference on Learning Representations (ICLR)",
       year: 2027,
+    },
+    {
+      title:
+        "Population-Aware Contrastive Channel Embeddings for Intracranial EEG",
+      authors:
+        "Keshav Balaji*, Shivashriganesh P. Mahato*, Divyansha Lachi, Eva L. Dyer",
+      venue: "Machine Learning for Health (ML4H)",
+      year: 2026,
+      github: "https://github.com/nerdslab/iCLR",
     },
   ] as Publication[],
 
