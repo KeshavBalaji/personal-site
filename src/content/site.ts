@@ -73,10 +73,10 @@ export const site = {
     },
     {
       title:
-        "BrainWideBench: A large-scale, multi-task benchmark for neuro-foundation models",
+        "BrainWideBench: Benchmarking large-scale pretraining and across-animal transfer in multi-region neural recordings",
       authors:
         "Alexandre Andre*, Shivashriganesh P. Mahato*, Vinam Arora, Keshav Balaji, et al.",
-      venue: "In review at ICLR",
+      venue: "International Conference on Learning Representations (ICLR)",
       year: 2027,
       arxiv: "https://arxiv.org/abs/2609.22064",
       github: "https://github.com/neuro-galaxy/ibl-brain-wide-bench",
@@ -85,8 +85,8 @@ export const site = {
       title:
         "Pretrained Neuron-Level Representations Enable Across-Subject Zero-Shot Transfer of Neural Decoders",
       authors:
-        "Vinam Arora, Divyansha Lachi, Shivashriganesh P. Mahato, Alexandre Andre, Jacob Poschl, Keshav Balaji, Gaelle Chapuis Lachi, Matthew R. Whiteway, Eva L. Dyer",
-      venue: "In review at ICLR",
+        "Vinam Arora, Divyansha Lachi, Shivashriganesh P. Mahato, Alexandre Andre, Jacob Poschl, Keshav Balaji, Gaelle Chapuis, Matthew R. Whiteway, Eva L. Dyer",
+      venue: "International Conference on Learning Representations (ICLR)",
       year: 2027,
     },
   ] as Publication[],
@@ -155,7 +155,7 @@ export const site = {
   // --- Education ---
   education: [
     {
-      degree: "M.S.E in Computer & Information Science",
+      degree: "M.S.E. in Computer & Information Science",
       institution: "University of Pennsylvania",
       location: "Philadelphia, PA",
       start: "2025",
